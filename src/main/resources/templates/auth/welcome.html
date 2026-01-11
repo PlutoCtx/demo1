@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欢迎页面</title>
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div class="container">
+  <div class="welcome-container">
+    <h2>欢迎使用我们的系统！</h2>
+    <p>您已成功登录系统。</p>
+    <div class="user-info">
+      <p>登录时间: <span id="loginTime"></span></p>
+    </div>
+    <button onclick="logout()" class="btn logout-btn">退出登录</button>
+  </div>
+</div>
+<script th:src="@{/js/welcome.js}"></script>
+</body>
+</html>
